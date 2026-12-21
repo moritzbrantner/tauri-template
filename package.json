@@ -35,13 +35,13 @@
     "verify": "bun run verify:fast && bun run test:e2e && bun run verify:native"
   },
   "dependencies": {
-    "@tauri-apps/api": "~2.12.4",
+    "@tauri-apps/api": "~2.13.0",
     "react": "^19.2.5",
     "react-dom": "^19.2.5"
   },
   "devDependencies": {
     "@playwright/test": "1.65.1",
-    "@tauri-apps/cli": "2.12.6",
+    "@tauri-apps/cli": "2.13.1",
     "@testing-library/jest-dom": "6.9.1",
     "@testing-library/react": "16.3.3",
     "@testing-library/user-event": "14.6.13",
