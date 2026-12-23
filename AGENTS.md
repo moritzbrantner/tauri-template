@@ -34,8 +34,7 @@
 
 ## Conventions
 
-- `conventions.json`, `conventions.lock.json`, and `.conventions/` are managed policy state.
-- Do not hand-edit vendored convention files. Refresh them through `coding-tooling` against an explicit convention-registry revision.
+- `conventions.json` selects the shared modules; read the current rules in `coding-agent-conventions` (`coding-tooling conventions resolve` lists them; no copy is kept here).
 - `.coding-tooling.json` defines repository validation tiers and capability expectations.
 - Keep test execution kinds explicit in filenames; Vitest unit tests use `.unit.test.*`, while Playwright uses its own non-Vitest suffix.
 

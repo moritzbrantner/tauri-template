@@ -14,7 +14,7 @@ The template keeps the default application self-contained. It does not require s
 - Vitest unit tests
 - Playwright browser-shell smoke test
 - Cargo fmt, Clippy, check, test, and build validation
-- vendored coding-agent convention snapshot
+- shared coding-agent conventions, selected in `conventions.json`
 - Renovate policy inherited from the shared repository landscape
 
 ## Initialize a new app
@@ -116,7 +116,7 @@ The `GitHub Pages` workflow validates the complete portfolio on pull requests an
 
 ## Repository policy
 
-`conventions.json`, `conventions.lock.json`, and `.conventions/` are the committed convention contract for coding agents and CI. Update them through `coding-tooling`; do not hand-edit the vendored snapshot. `.coding-tooling.json` declares the deterministic validation tiers used by the shared repository foundation.
+`conventions.json` selects the shared convention modules for coding agents and CI. `coding-tooling` always applies their current version, so no copy is committed. `.coding-tooling.json` declares the deterministic validation tiers used by the shared repository foundation.
 
 ## Adding a native capability
 
