@@ -14,7 +14,7 @@ permissions:
 jobs:
   fast:
     name: Fast validation
-    uses: moritzbrantner/reusable-workflows/.github/workflows/coding-tooling-validation.yml@8da6ad737d4746159414bde686d5c7422e0a9232
+    uses: moritzbrantner/reusable-workflows/.github/workflows/coding-tooling-validation.yml@db09812c4c69770813646e205b012fd21e11a4f6
     with:
       operation: run
       tier: fast
