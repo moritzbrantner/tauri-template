@@ -30,7 +30,7 @@
 - `.repository-environment.toml` declares non-native environment requirements such as Linux Tauri packages.
 - `scripts/codex-environment.sh` is the stable setup/maintenance entrypoint.
 - Run `bash scripts/codex-environment.sh setup` on a fresh environment and `maintenance` after dependency-state changes.
-- Do not silently replace exact pins with moving `latest`, `stable`, or major-version aliases.
+- Apart from Bun and Rust above, do not silently replace exact pins with moving `latest`, `stable`, or major-version aliases.
 
 ## Conventions
 
@@ -59,7 +59,6 @@ Browser Playwright coverage is not evidence that native Tauri/OS behavior works.
 
 ## Dependency policy
 
-- Keep Bun and Rust toolchains pinned by repository-native files.
 - Keep `bun.lock` and `src-tauri/Cargo.lock` committed.
 - Use locked installs/checks in automation.
 - Use Oxfmt/Oxlint for frontend formatting/linting and Cargo fmt/Clippy for Rust.
